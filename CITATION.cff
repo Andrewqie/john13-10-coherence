@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use these scripts or results, please cite them as below."
+title: "Pregenealogical Coherence at John 13:10"
+type: software
+authors:
+  - family-names: Qie
+    given-names: Jiabin
+    affiliation: Calvin Theological Seminary
+version: "1.0"
+date-released: "2026-12-11"
+license: MIT
+abstract: >-
+  Scripts and results for a pregenealogical-coherence analysis of John 13:10,
+  computed from the IGNTP's initial apparatus of the Greek manuscripts for the
+  Editio Critica Maior of John (positive apparatus, version 1.1), chapters 11-21.
+keywords:
+  - Gospel of John
+  - textual criticism
+  - CBGM
+  - Editio Critica Maior
