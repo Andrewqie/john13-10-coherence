@@ -9,6 +9,8 @@ authors:
 version: "1.0"
 date-released: "2026-12-11"
 license: MIT
+doi: 10.5281/zenodo.25105088
+repository-code: "https://github.com/Andrewqie/john13-10-coherence"
 abstract: >-
   Scripts and results for a pregenealogical-coherence analysis of John 13:10,
   computed from the IGNTP's initial apparatus of the Greek manuscripts for the

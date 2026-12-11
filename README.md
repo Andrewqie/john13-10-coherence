@@ -1,5 +1,7 @@
 # Pregenealogical Coherence at John 13:10
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25105088.svg)](https://doi.org/10.5281/zenodo.25105088)
+
 Scripts, data references and results for the text-critical analysis of John 13:10 (εἰ μὴ τοὺς πόδας) in my PhD dissertation on John 13, Calvin Theological Seminary.
 
 The analysis applies the first stage of the Coherence-Based Genealogical Method (CBGM), **pregenealogical coherence**, to the IGNTP's initial apparatus of the Greek manuscripts for the *Editio Critica Maior* (ECM) of John. It follows the procedure described in Tommy Wasserman and Peter J. Gurry, *A New Approach to Textual Criticism: An Introduction to the Coherence-Based Genealogical Method*, RBS 80 (Atlanta: SBL Press, 2017), ch. 3.
@@ -89,6 +91,10 @@ I used Claude Code (Anthropic) to help me write these programs and run the data.
 
 ## Citation
 
-If you use these scripts or results, please cite them as given in `CITATION.cff`.
+If you use these scripts or results, please cite the archived version:
+
+Jiabin Qie, *Pregenealogical Coherence at John 13:10*, version 1.0 (Zenodo, 2026), https://doi.org/10.5281/zenodo.25105088.
+
+See also `CITATION.cff`.
 
 Jiabin Qie, PhD Candidate, Calvin Theological Seminary, Grand Rapids, Michigan
